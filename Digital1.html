@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Visionary Digital</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #0e0e0e;
+            --bg-card: #1a1a1a;
+            --gold: #f5c97a;
+            --text-muted: #aaaaaa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: var(--bg-main);
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        header {
+            background: #000;
+            border-bottom: 1px solid #222;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            margin-left: 24px;
+            color: #cccccc;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* HERO */
+        .hero {
+            padding: 110px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: auto;
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 14px 36px;
+            background: var(--gold);
+            color: #000;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        /* SECTION */
+        section {
+            padding: 90px 0;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 50px;
+        }
+
+        /* LINK RESMI */
+        .official-links a {
+            display: block;
+            background: var(--bg-card);
+            padding: 18px 22px;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .official-links a:hover {
+            border-color: var(--gold);
+        }
+
+        /* PRODUCT */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: var(--bg-card);
+            padding: 28px;
+            border-radius: 14px;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--gold);
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .product-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .product-card a {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #222;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header">
+        <div class="logo">Zen Visionary Digital</div>
+        <nav>
+            <a href="#produk">Produk</a>
+            <a href="#asset">Asset</a>
+            <a href="#link">Link Resmi</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Digital Product & Creative Asset<br>Berstandar Premium</h1>
+        <p>
+            Zen Visionary Digital menyediakan produk digital, eBook premium, dan asset editing
+            berkualitas tinggi untuk kreator, pebisnis, dan entrepreneur modern.
+        </p>
+        <a href="#produk" class="btn-primary">Jelajahi Produk Terlaris</a>
+    </div>
+</section>
+
+<section id="link">
+    <div class="container">
+        <h2>Link Akun Resmi Kami</h2>
+        <div class="official-links">
+            <a href="https://lynk.id/zen_visionary" target="_blank">Official Store – Lynk.id</a>
+            <a href="https://www.tiktok.com/@zenvisionaryofficial?_r=1&_t=ZS-93Fvv6bFcZh" target="_blank">
+                TikTok Resmi – Zen Visionary
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="produk">
+    <div class="container">
+        <h2>Produk Digital Terlaris</h2>
+        <div class="products">
+            <div class="product-card">
+                <h3>8 Juta Produk Digital</h3>
+                <p>Koleksi masif produk digital siap jual ulang.</p>
+                <a href="https://lynk.id/zen_visionary/rlv2x72j0yrv/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+
+            <div class="product-card">
+                <h3>Paket Super Lengkap</h3>
+                <p>Solusi total untuk bisnis digital modern.</p>
+                <a href="https://lynk.id/zen_visionary/rjl055r71116/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+
+            <div class="product-card">
+                <h3>43 Juta eBook Premium</h3>
+                <p>eBook eksklusif + banyak bonus bernilai tinggi.</p>
+                <a href="https://lynk.id/zen_visionary/rjl055r71116/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+
+            <div class="product-card">
+                <h3>2599+ eBook Premium</h3>
+                <p>Koleksi eBook untuk berbagai niche bisnis.</p>
+                <a href="https://lynk.id/zen_visionary/koxjgeqykgx9/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="asset">
+    <div class="container">
+        <h2>Asset Editing Profesional</h2>
+        <div class="products">
+            <div class="product-card">
+                <h3>Mega Editing Bundle</h3>
+                <a href="https://lynk.id/zen_visionary/q8z9y8xjndkq/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+
+            <div class="product-card">
+                <h3>Paket Trio Hemat (Pro)</h3>
+                <a href="http://lynk.id/zen_visionary/yzx40mw3pmwx/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+
+            <div class="product-card">
+                <h3>Asset Editing 30GB (Pro)</h3>
+                <a href="http://lynk.id/zen_visionary/9pvvooowe4gk/checkout" target="_blank">Beli Sekarang</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Zen Visionary Digital. All Rights Reserved.
+</footer>
+
+<script>
+    console.log("Zen Visionary Digital | Website Loaded");
+</script>
+
+</body>
+</html>
